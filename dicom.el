@@ -628,9 +628,9 @@ The command is specified as FMT string with ARGS."
                               (alist-get 'CineRate dicom--data)
                               "25"))))))))
 
-;;;###autoload
 (defun dicom-open-at-point ()
   "Open DICOM at point."
+  (declare (completion ignore))
   (interactive)
   (if-let* ((file
              (if (mouse-event-p last-input-event)
